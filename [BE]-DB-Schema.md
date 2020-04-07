@@ -30,7 +30,7 @@ Table : Card
 | title        | VARCHAR(64)                       |      |
 | content      | VARCHAR(500)                      |      |
 | category     | BIGINT REFERENCES category(id)    |      |
-| deleted      | BOOLEAN                           |      |
+| is_deleted      | BOOLEAN                           |      |
 | time_created | DATETIME                          |      |
 
 
