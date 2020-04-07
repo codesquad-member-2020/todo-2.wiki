@@ -18,7 +18,7 @@ Table : Category
 | id           | BIGINT PRIMARY KEY AUTO_INCREMENT |      |
 | title        | VARCHAR(64)                       |      |
 | board        | BIGINT REFERENCES board(id)       |      |
-
+| board_key    | INT                               |      |
 
 
 Table : Card
