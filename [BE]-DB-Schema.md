@@ -35,7 +35,7 @@ Table : Card
 
 
 
-Table : History
+Table : Log
 
 | Column Name  | Data Type                               | Etc  |
 | ------------ | --------------------------------------- | ---- |
